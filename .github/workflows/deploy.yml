@@ -31,4 +31,4 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
-          server-dir: /wwwmis93_.beget.tech/public_html/
+          server-dir: /wwwmis93_beget.tech/public_html/
